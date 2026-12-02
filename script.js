@@ -48,7 +48,9 @@ document.getElementById("year").textContent = new Date().getFullYear();
     return card;
   }
 
-  fetch("https://api.github.com/users/Mypatoff/repos?sort=updated&per_page=10")
+  var featured = ["Mypatoff.github.io", "Mypatoff", "ClubControl", "ClubControl-Lite", "online-shop-management", "TimeTable", "screentime", "wasteless", "basic-math-project"];
+
+  fetch("https://api.github.com/users/Mypatoff/repos?sort=updated&per_page=30")
     .then(function (res) {
       if (!res.ok) throw new Error("bad response");
       return res.json();
@@ -57,7 +59,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
       if (!Array.isArray(repos)) throw new Error("bad data");
 
       var filtered = repos.filter(function (r) {
-        return !r.fork && r.name !== "Mypatoff.github.io";
+        return !r.fork && featured.indexOf(r.name) === -1;
       }).slice(0, 6);
 
       if (filtered.length === 0) {
