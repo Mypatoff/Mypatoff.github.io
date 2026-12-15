@@ -109,9 +109,9 @@ p { margin: 0; }
 }
 @media (min-width: 960px) {
   .tiles { grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); }
-  .term { margin-top: clamp(60px, 9vh, 120px); }
+  .term { margin-top: clamp(32px, 5vh, 64px); }
 }
-.win.hello, .win.term { box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5); background: rgba(13, 16, 28, 0.96); }
+.win.hello, .win.term, .win.act { box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5); background: rgba(13, 16, 28, 0.96); }
 .lead { font-size: clamp(18px, 1.5vw, 21px); color: var(--ink); max-width: 34ch; }
 .prose { color: var(--muted); max-width: 62ch; }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
@@ -155,19 +155,54 @@ p { margin: 0; }
 @keyframes blink { 50% { opacity: 0; } }
 @media (max-width: 520px) { .logo { display: none; } .term .wb { font-size: 13px; } }
 
+/* GitHub activity */
+.act { grid-column: 1 / -1; }
+.act .wb { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 20px 40px; padding-block: 20px; }
+.heat-wrap { overflow-x: auto; max-width: 100%; scrollbar-width: thin; }
+.heat {
+  --c: 13px;
+  display: grid;
+  width: max-content;
+  grid-template-columns: auto repeat(var(--w, 20), var(--c));
+  grid-template-rows: 16px repeat(7, var(--c));
+  gap: 3px;
+  font: 12px/1 var(--mono);
+  color: var(--muted);
+}
+@media (min-width: 1200px) { .heat { --c: 15px; } }
+@media (max-width: 520px) { .heat { --c: 10px; } }
+.heat b { font-weight: 400; white-space: nowrap; }
+.heat .wd { padding-right: 6px; align-self: center; }
+.heat i, .legend i { display: block; width: var(--c, 11px); height: var(--c, 11px); border-radius: 3px; }
+.l0 { background: #181d30; }
+.l1 { background: #1e3594; }
+.l2 { background: #2a50d8; }
+.l3 { background: #4a76ff; }
+.l4 { background: #9db4ff; }
+.act-side { flex: 1 1 320px; display: grid; gap: 14px; }
+.gstats { margin: 0; display: flex; flex-wrap: wrap; gap: 12px 36px; }
+.gstats dt { font: 600 clamp(28px, 2.6vw, 36px)/1 var(--display); letter-spacing: -0.02em; color: var(--ink); }
+.gstats div:first-child dt { color: var(--link); }
+.gstats dd { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+.legend { display: flex; align-items: center; gap: 4px; font-size: 13px; color: var(--muted); }
+.legend i { --c: 11px; }
+
 /* Bands */
 .band { padding: clamp(56px, 7vw, 96px) var(--gut); }
 .alt { background: var(--alt); border-block: 1px solid #161a28; }
 
 /* Projects */
+.group { font-size: clamp(22px, 2.2vw, 26px); margin-bottom: 18px; }
+.grid + .group { margin-top: clamp(44px, 5vw, 64px); }
 .grid { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 680px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .feat, .soon { grid-column: span 2; }
+  .grid > :last-child:nth-child(odd) { grid-column: span 2; }
 }
 @media (min-width: 1040px) {
-  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .soon { grid-column: auto; }
+  .grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .grid > .card, .grid > :last-child:nth-child(odd) { grid-column: span 2; }
+  .grid > .feat { grid-column: span 3; }
 }
 .card { transition: border-color 120ms ease; }
 .card .tb { transition: background-color 120ms ease, color 120ms ease; }
@@ -177,9 +212,9 @@ p { margin: 0; }
 .card .go { margin-top: auto; font-weight: 600; text-decoration: none; align-self: flex-start; padding-block: 4px; }
 .card .go::after { content: " \2192"; }
 .card .go:hover { text-decoration: underline; }
-.feat .wb { justify-content: center; }
-.feat h3 { font-size: clamp(28px, 3vw, 38px); }
-.feat p { font-size: 18px; color: var(--ink); max-width: 48ch; }
+.feat h3 { font-size: clamp(28px, 3vw, 36px); }
+.feat p { font-size: 18px; color: var(--ink); max-width: 52ch; }
+.feat .detail { font-size: 16px; color: var(--muted); }
 .soon { border-style: dashed; background: transparent; }
 .soon .tb { background: transparent; }
 .soon:hover { border-color: var(--line); }
@@ -195,9 +230,8 @@ p { margin: 0; }
   padding: 6px 9px;
   border-radius: 3px;
 }
-.tags span.hot { color: var(--orange); border-color: rgba(255, 122, 69, 0.5); }
 
-.more { margin-top: 16px; }
+.more { margin-top: clamp(44px, 5vw, 64px); }
 .ls { list-style: none; margin: 0; padding: 0; }
 .ls li {
   display: grid;
