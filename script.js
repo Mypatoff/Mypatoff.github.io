@@ -5,50 +5,39 @@ document.getElementById("year").textContent = new Date().getFullYear();
   var gridEl = document.getElementById("repo-grid");
   var profileUrl = "https://github.com/Mypatoff";
 
-  function showFallback() {
-    statusEl.textContent = "";
+  // Repos already shown as hand-written project cards, or not worth listing.
+  var featured = ["Mypatoff.github.io", "Mypatoff", "ClubControl", "ClubControl-Lite", "online-shop-management", "TimeTable", "screentime", "wasteless", "basic-math-project"];
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  function showFallback(message) {
     gridEl.textContent = "";
-    var p = document.createElement("p");
-    var link = document.createElement("a");
+    statusEl.textContent = message || "Couldn't load repositories right now. ";
+    var link = el("a", "", "See everything on my GitHub profile");
     link.href = profileUrl;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
-    link.textContent = "Couldn't load repositories. See my profile: " + profileUrl;
-    p.appendChild(link);
-    statusEl.appendChild(p);
+    statusEl.appendChild(link);
   }
 
   function buildCard(repo) {
-    var card = document.createElement("div");
-    card.className = "card repo-card";
+    var card = el("article", "card");
+    card.appendChild(el("h3", "", repo.name));
+    card.appendChild(el("p", "", repo.description || "No description provided."));
+    if (repo.language) card.appendChild(el("p", "repo-lang", repo.language));
 
-    var h3 = document.createElement("h3");
-    h3.textContent = repo.name;
-    card.appendChild(h3);
-
-    var desc = document.createElement("p");
-    desc.textContent = repo.description || "No description provided.";
-    card.appendChild(desc);
-
-    if (repo.language) {
-      var lang = document.createElement("p");
-      lang.className = "repo-lang";
-      lang.textContent = repo.language;
-      card.appendChild(lang);
-    }
-
-    var link = document.createElement("a");
+    var link = el("a", "more", "View on GitHub");
     link.href = repo.html_url;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
-    link.className = "btn btn-secondary btn-small";
-    link.textContent = "View on GitHub";
     card.appendChild(link);
-
     return card;
   }
-
-  var featured = ["Mypatoff.github.io", "Mypatoff", "ClubControl", "ClubControl-Lite", "online-shop-management", "TimeTable", "screentime", "wasteless", "basic-math-project"];
 
   fetch("https://api.github.com/users/Mypatoff/repos?sort=updated&per_page=30")
     .then(function (res) {
@@ -58,21 +47,19 @@ document.getElementById("year").textContent = new Date().getFullYear();
     .then(function (repos) {
       if (!Array.isArray(repos)) throw new Error("bad data");
 
-      var filtered = repos.filter(function (r) {
+      var rest = repos.filter(function (r) {
         return !r.fork && featured.indexOf(r.name) === -1;
       }).slice(0, 6);
 
-      if (filtered.length === 0) {
-        showFallback();
+      if (rest.length === 0) {
+        showFallback("Nothing else to list yet. ");
         return;
       }
 
       statusEl.textContent = "";
-      filtered.forEach(function (repo) {
+      rest.forEach(function (repo) {
         gridEl.appendChild(buildCard(repo));
       });
     })
-    .catch(function () {
-      showFallback();
-    });
+    .catch(function () { showFallback(); });
 })();
