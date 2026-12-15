@@ -8,222 +8,220 @@
 <meta property="og:title" content="Davron — IT Enthusiast">
 <meta property="og:description" content="Davron, aspiring IT professional. Hardware &amp; Linux background, building software in Go and C# with AI-assisted development.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#1240e0">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231240e0'/%3E%3Ctext x='50' y='71' font-size='62' font-weight='700' text-anchor='middle' fill='%23fff' font-family='Arial,sans-serif'%3ED%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#05070f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%233d6bff'/%3E%3Ctext x='50' y='71' font-size='62' font-weight='700' text-anchor='middle' fill='%23fff' font-family='Arial,sans-serif'%3ED%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="top">
-  <nav class="in nav" aria-label="Primary">
-    <a href="#top" class="brand">Davron</a>
-    <div class="links scroll">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#languages">Languages</a>
-      <a href="#contact">Contact</a>
-    </div>
+<header class="bar">
+  <nav class="ws" aria-label="Primary">
+    <a href="#top" data-ws="top"><b>1</b> about</a>
+    <a href="#projects" data-ws="projects"><b>2</b> projects</a>
+    <a href="#work" data-ws="work"><b>3</b> work</a>
+    <a href="#contact" data-ws="contact"><b>4</b> contact</a>
   </nav>
+  <p class="status"><span class="dim">i3</span> <span id="clock"></span></p>
 </header>
 
 <main id="main">
 
-<section id="top" class="hero band">
-  <div class="in hero-in">
-    <div class="hero-text">
-      <p class="kicker">IT enthusiast</p>
-      <h1>Hi, I'm Davron.</h1>
-      <p class="lead">I fix computers, live in Linux, and build my own software in Go and C#.</p>
-      <div class="actions">
-        <a href="#projects" class="btn btn-solid">See my projects</a>
-        <a href="#contact" class="btn btn-line">Contact</a>
+<section id="top" class="desk">
+  <svg class="wall" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#040824"/>
+        <stop offset="0.75" stop-color="#1c3bc4"/>
+      </linearGradient>
+    </defs>
+    <rect width="1600" height="900" fill="url(#sky)"/>
+    <g fill="#fff">
+      <circle cx="80" cy="60" r="1.6" opacity=".8"/><circle cx="210" cy="140" r="1.2" opacity=".6"/>
+      <circle cx="330" cy="40" r="1.8" opacity=".9"/><circle cx="460" cy="110" r="1.1" opacity=".5"/>
+      <circle cx="560" cy="30" r="1.4" opacity=".7"/><circle cx="690" cy="90" r="1.9" opacity=".9"/>
+      <circle cx="790" cy="170" r="1.1" opacity=".5"/><circle cx="880" cy="50" r="1.5" opacity=".8"/>
+      <circle cx="990" cy="130" r="1.2" opacity=".6"/><circle cx="1090" cy="70" r="1.7" opacity=".9"/>
+      <circle cx="1180" cy="200" r="1.1" opacity=".5"/><circle cx="1260" cy="40" r="1.3" opacity=".7"/>
+      <circle cx="1530" cy="80" r="1.6" opacity=".8"/><circle cx="1560" cy="250" r="1.1" opacity=".5"/>
+      <circle cx="140" cy="260" r="1.2" opacity=".5"/><circle cx="400" cy="230" r="1.4" opacity=".6"/>
+      <circle cx="620" cy="280" r="1" opacity=".4"/><circle cx="1010" cy="290" r="1.2" opacity=".4"/>
+      <circle cx="1330" cy="300" r="1.3" opacity=".5"/><circle cx="40" cy="380" r="1" opacity=".4"/>
+    </g>
+    <!-- moon -->
+    <circle cx="1420" cy="170" r="150" fill="#fff" opacity=".04"/>
+    <circle cx="1420" cy="170" r="100" fill="#fff" opacity=".06"/>
+    <circle cx="1420" cy="170" r="62" fill="#f4f1ea"/>
+    <path d="M1420 108 A62 62 0 0 1 1420 232 A48 62 0 0 0 1420 108 Z" fill="#d9d4c8"/>
+    <circle cx="1400" cy="150" r="9" fill="#e2ddd1"/>
+    <circle cx="1432" cy="196" r="6" fill="#e2ddd1"/>
+    <!-- far range -->
+    <path d="M0 600 L120 560 L230 590 L360 520 L470 575 L600 540 L720 580 L860 500 L980 560 L1100 520 L1230 575 L1360 530 L1480 570 L1600 540 V900 H0 Z" fill="#2a4bdc"/>
+    <!-- middle range, moonlit from the right -->
+    <path d="M0 690 L150 620 L260 660 L420 580 L560 650 L700 610 L820 670 L980 600 L1120 660 L1260 615 L1400 670 L1600 620 V900 H0 Z" fill="#1834b8"/>
+    <g fill="#122a9a">
+      <polygon points="150,620 0,690 0,730 130,740"/>
+      <polygon points="420,580 260,660 400,770"/>
+      <polygon points="700,610 560,650 680,750"/>
+      <polygon points="980,600 820,670 960,780"/>
+      <polygon points="1260,615 1120,660 1240,770"/>
+      <polygon points="1600,620 1400,670 1600,760"/>
+    </g>
+    <path d="M150 620 L260 660 M420 580 L560 650 M700 610 L820 670 M980 600 L1120 660 M1260 615 L1400 670" stroke="#4a6cf5" stroke-width="3" opacity=".7"/>
+    <!-- near hills with a lit cabin -->
+    <path d="M0 790 L180 730 L320 770 L480 705 L640 775 L800 735 L960 795 L1120 745 L1300 805 L1460 755 L1600 785 V900 H0 Z" fill="#0f1f78"/>
+    <polygon points="1088,756 1120,736 1152,756" fill="#0a1658"/>
+    <rect x="1094" y="756" width="52" height="30" fill="#0a1658"/>
+    <rect x="1104" y="764" width="10" height="10" fill="#ff8a4c"/>
+    <rect x="1126" y="764" width="10" height="10" fill="#ffb27a"/>
+    <circle cx="1120" cy="768" r="34" fill="#ff8a4c" opacity=".1"/>
+    <!-- ground that runs into the page -->
+    <path d="M0 852 C300 822 520 872 800 846 C1100 820 1320 862 1600 838 V900 H0 Z" fill="#0b0d17"/>
+  </svg>
+
+  <div class="in tiles">
+    <article class="win focus hello">
+      <div class="tb">about.md</div>
+      <div class="wb">
+        <h1>Hi, I'm Davron.</h1>
+        <p class="lead">I fix computers, live in Linux, and build my own software in Go and C#.</p>
+        <p class="prose">
+          I have about 5 years of hands-on IT experience, mostly gained in computer clubs, and I've used
+          Linux daily for the past 3 years. I'm strong in math, a secondary school graduate, and now
+          building software in Go and C# with AI-assisted development. My goal: building a career in IT
+          and software, aiming to work on things that matter.
+        </p>
+        <div class="actions">
+          <a href="#projects" class="btn btn-solid">See my projects</a>
+          <a href="#contact" class="btn btn-line">Contact me</a>
+        </div>
       </div>
-    </div>
+    </article>
 
-    <figure class="art" aria-hidden="true">
-      <svg viewBox="0 0 640 460" role="img">
-        <!-- far wall glow -->
-        <circle cx="360" cy="230" r="215" fill="var(--glow)"/>
-        <circle cx="360" cy="230" r="150" fill="var(--glow2)"/>
-        <!-- lamp light -->
-        <polygon points="106,150 146,124 440,384 150,384" fill="#fff" opacity=".07"/>
-
-        <!-- desk -->
-        <rect x="0" y="384" width="640" height="20" rx="4" fill="#eef2ff"/>
-        <rect x="10" y="404" width="620" height="26" fill="#c3cefa"/>
-        <rect x="10" y="404" width="620" height="4" fill="#a9b8f5"/>
-        <rect x="34" y="430" width="16" height="30" fill="#8fa3f0"/>
-        <rect x="590" y="430" width="16" height="30" fill="#8fa3f0"/>
-
-        <!-- lamp -->
-        <rect x="24" y="383" width="64" height="10" rx="5" fill="#0b0b10"/>
-        <path d="M56 386 L40 240 L92 122" fill="none" stroke="#0b0b10" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="40" cy="240" r="6" fill="#ff5a36"/>
-        <circle cx="92" cy="122" r="5" fill="#ff5a36"/>
-        <path d="M84 118 L100 104 L148 122 L106 154 Z" fill="#0b0b10"/>
-        <path d="M148 122 L106 154" stroke="#ffd9bf" stroke-width="4" stroke-linecap="round"/>
-        <circle cx="129" cy="139" r="6" fill="#fff4e6"/>
-
-        <!-- monitor -->
-        <polygon points="236,394 322,394 338,402 252,402" fill="#0b0b10" opacity=".18"/>
-        <rect x="214" y="384" width="92" height="9" rx="3" fill="#0b0b10"/>
-        <rect x="248" y="316" width="24" height="70" fill="#1c2447"/>
-        <rect x="260" y="316" width="12" height="70" fill="#121833"/>
-        <rect x="110" y="106" width="300" height="216" rx="12" fill="#0b0f22"/>
-        <rect x="110" y="106" width="292" height="210" rx="12" fill="#1c2447"/>
-        <path d="M122 107 H390 M111 118 V302" stroke="#4a5aa0" stroke-width="2" stroke-linecap="round"/>
-        <rect x="122" y="118" width="268" height="186" rx="4" fill="#0a0d18"/>
-        <!-- i3 bar -->
-        <rect x="122" y="118" width="268" height="12" fill="#121933"/>
-        <rect x="126" y="120.5" width="12" height="7" rx="1.5" fill="#3d6bff"/>
-        <rect x="141" y="120.5" width="12" height="7" rx="1.5" fill="#2a3360"/>
-        <rect x="156" y="120.5" width="12" height="7" rx="1.5" fill="#2a3360"/>
-        <rect x="328" y="122" width="26" height="4" rx="2" fill="#2a3360"/>
-        <rect x="358" y="122" width="26" height="4" rx="2" fill="#8aa4ff"/>
-        <!-- code pane -->
-        <rect x="126" y="134" width="156" height="166" rx="3" fill="#0f1530" stroke="#3d6bff" stroke-width="1.5"/>
-        <g fill="#c9d2f0">
-          <rect x="134" y="142" width="40" height="5" rx="2.5" fill="#ff7a59"/>
-          <rect x="134" y="164" width="60" height="5" rx="2.5" fill="#8aa4ff"/>
-          <rect x="144" y="175" width="90" height="5" rx="2.5"/>
-          <rect x="144" y="186" width="70" height="5" rx="2.5"/>
-          <rect x="154" y="197" width="80" height="5" rx="2.5" fill="#8aa4ff"/>
-          <rect x="154" y="208" width="50" height="5" rx="2.5"/>
-          <rect x="144" y="219" width="20" height="5" rx="2.5"/>
-          <rect x="134" y="230" width="12" height="5" rx="2.5" fill="#8aa4ff"/>
-          <rect x="134" y="252" width="72" height="5" rx="2.5" fill="#8aa4ff"/>
-          <rect x="144" y="263" width="100" height="5" rx="2.5"/>
-          <rect x="144" y="274" width="56" height="5" rx="2.5" fill="#ff7a59"/>
-          <rect x="134" y="285" width="12" height="5" rx="2.5" fill="#8aa4ff"/>
-        </g>
-        <rect class="caret" x="204" y="273" width="3" height="8" fill="#ff5a36"/>
-        <!-- terminal pane -->
-        <rect x="286" y="134" width="100" height="82" rx="3" fill="#0f1530"/>
-        <g fill="#5a6699">
-          <rect x="292" y="142" width="5" height="5" rx="1" fill="#ff7a59"/>
-          <rect x="300" y="142" width="46" height="5" rx="2.5" fill="#c9d2f0"/>
-          <rect x="292" y="153" width="70" height="5" rx="2.5"/>
-          <rect x="292" y="164" width="58" height="5" rx="2.5"/>
-          <rect x="292" y="175" width="5" height="5" rx="1" fill="#ff7a59"/>
-          <rect x="300" y="175" width="30" height="5" rx="2.5" fill="#c9d2f0"/>
-          <rect x="292" y="186" width="64" height="5" rx="2.5"/>
-          <rect x="292" y="197" width="5" height="5" rx="1" fill="#ff7a59"/>
-        </g>
-        <!-- meters pane -->
-        <rect x="286" y="220" width="100" height="80" rx="3" fill="#0f1530"/>
-        <g fill="#1b2342">
-          <rect x="294" y="230" width="84" height="6" rx="3"/>
-          <rect x="294" y="244" width="84" height="6" rx="3"/>
-          <rect x="294" y="258" width="84" height="6" rx="3"/>
-          <rect x="294" y="272" width="84" height="6" rx="3"/>
-        </g>
-        <rect x="294" y="230" width="52" height="6" rx="3" fill="#3d6bff"/>
-        <rect x="294" y="244" width="30" height="6" rx="3" fill="#3d6bff"/>
-        <rect x="294" y="258" width="66" height="6" rx="3" fill="#ff7a59"/>
-        <rect x="294" y="272" width="40" height="6" rx="3" fill="#3d6bff"/>
-        <rect x="294" y="287" width="40" height="5" rx="2.5" fill="#5a6699"/>
-        <polygon points="122,130 210,130 140,304 122,304" fill="#fff" opacity=".035"/>
-
-        <!-- keyboard -->
-        <polygon points="160,386 360,386 368,398 152,398" fill="#dfe5fb"/>
-        <polygon points="152,398 368,398 368,401 152,401" fill="#8f9cc9"/>
-        <path d="M164 390 H356 M160 394 H362" stroke="#9aa6cc" stroke-width="1.6" stroke-dasharray="9 3"/>
-
-        <!-- tower -->
-        <polygon points="470,394 604,394 622,402 488,402" fill="#0b0b10" opacity=".2"/>
-        <rect x="450" y="386" width="18" height="7" fill="#0b0b10"/>
-        <rect x="562" y="386" width="18" height="7" fill="#0b0b10"/>
-        <rect x="440" y="118" width="150" height="270" rx="10" fill="#0b0f22"/>
-        <rect x="440" y="118" width="140" height="268" rx="10" fill="#1c2447"/>
-        <path d="M452 119 H568 M441 130 V374" stroke="#4a5aa0" stroke-width="2" stroke-linecap="round"/>
-        <circle cx="585" cy="134" r="2.5" fill="#ff5a36"/>
-        <path d="M585 150 V372" stroke="#161c38" stroke-width="2" stroke-dasharray="6 6"/>
-        <rect x="452" y="132" width="116" height="242" rx="6" fill="#0a0d18"/>
-        <!-- motherboard -->
-        <rect x="460" y="140" width="84" height="150" rx="3" fill="#1240e0"/>
-        <path d="M466 214 H500 V228 H540 M466 282 H486 V236 M520 140 V150" fill="none" stroke="#3d63f0" stroke-width="1.5"/>
-        <!-- cpu cooler -->
-        <rect x="476" y="156" width="48" height="48" rx="5" fill="#8f9cc9"/>
-        <rect x="476" y="156" width="44" height="44" rx="5" fill="#dfe5fb"/>
-        <circle cx="498" cy="178" r="17" fill="#141a33"/>
-        <circle cx="498" cy="178" r="10" fill="none" stroke="#3a4680" stroke-width="12" stroke-dasharray="10 5.7"/>
-        <circle cx="498" cy="178" r="4" fill="#dfe5fb"/>
-        <!-- ram -->
-        <rect x="527" y="152" width="6" height="60" rx="1" fill="#141a33"/>
-        <rect x="536" y="152" width="6" height="60" rx="1" fill="#141a33"/>
-        <rect x="527" y="152" width="6" height="8" fill="#ff5a36"/>
-        <rect x="536" y="152" width="6" height="8" fill="#ff5a36"/>
-        <!-- gpu -->
-        <rect x="452" y="240" width="6" height="36" fill="#8f9cc9"/>
-        <rect x="456" y="246" width="106" height="30" rx="3" fill="#11162a"/>
-        <rect x="456" y="244" width="104" height="28" rx="3" fill="#2a3360"/>
-        <circle cx="482" cy="258" r="10" fill="#0a0d18"/>
-        <circle cx="532" cy="258" r="10" fill="#0a0d18"/>
-        <circle cx="482" cy="258" r="6" fill="none" stroke="#3a4680" stroke-width="6" stroke-dasharray="6 3.4"/>
-        <circle cx="532" cy="258" r="6" fill="none" stroke="#3a4680" stroke-width="6" stroke-dasharray="6 3.4"/>
-        <circle cx="482" cy="258" r="2.5" fill="#dfe5fb"/>
-        <circle cx="532" cy="258" r="2.5" fill="#dfe5fb"/>
-        <!-- cables + psu -->
-        <path d="M480 322 C480 304 472 302 472 290 M512 322 C512 304 536 304 536 290" fill="none" stroke="#3a4680" stroke-width="5" stroke-linecap="round"/>
-        <rect x="456" y="322" width="104" height="46" rx="3" fill="#141a33"/>
-        <circle cx="528" cy="345" r="16" fill="none" stroke="#2a3360" stroke-width="2"/>
-        <circle cx="528" cy="345" r="10" fill="none" stroke="#2a3360" stroke-width="2"/>
-        <circle cx="528" cy="345" r="4" fill="#2a3360"/>
-        <rect x="466" y="334" width="30" height="20" rx="2" fill="#eef2ff"/>
-        <rect x="470" y="339" width="18" height="3" fill="#1240e0"/>
-        <rect x="470" y="346" width="12" height="3" fill="#9aa6cc"/>
-
-        <!-- books + pawn on the tower -->
-        <rect x="462" y="102" width="90" height="16" rx="2" fill="#f4f6ff"/>
-        <rect x="462" y="112" width="90" height="6" rx="1" fill="#c9d2f0"/>
-        <rect x="470" y="88" width="74" height="14" rx="2" fill="#ff5a36"/>
-        <rect x="470" y="93" width="74" height="3" fill="#ffc7b5"/>
-        <rect x="492" y="82" width="30" height="6" rx="3" fill="#0b0b10"/>
-        <path d="M496 82 C500 72 501 64 503 58 H511 C513 64 514 72 518 82 Z" fill="#0b0b10"/>
-        <rect x="498" y="54" width="18" height="5" rx="2.5" fill="#0b0b10"/>
-        <circle cx="507" cy="45" r="9" fill="#0b0b10"/>
-        <path d="M501 40 A7 7 0 0 1 506 37" stroke="#4a5aa0" stroke-width="2" fill="none" stroke-linecap="round"/>
-      </svg>
-    </figure>
+    <article class="win term" aria-label="Quick facts">
+      <div class="tb">davron@portfolio: ~</div>
+      <div class="wb mono">
+        <p><span class="pr">davron@portfolio</span> <span class="dim">~ $</span> neofetch</p>
+        <div class="fetch">
+<svg class="logo" viewBox="0 0 76 76" width="76" height="76" aria-hidden="true"><g fill="#1b2a7a" transform="translate(4 4)"><rect x="0" y="0" width="11" height="11"/><rect x="12" y="0" width="11" height="11"/><rect x="24" y="0" width="11" height="11"/><rect x="36" y="0" width="11" height="11"/><rect x="48" y="0" width="11" height="11"/><rect x="0" y="12" width="11" height="11"/><rect x="12" y="12" width="11" height="11"/><rect x="48" y="12" width="11" height="11"/><rect x="60" y="12" width="11" height="11"/><rect x="0" y="24" width="11" height="11"/><rect x="12" y="24" width="11" height="11"/><rect x="48" y="24" width="11" height="11"/><rect x="60" y="24" width="11" height="11"/><rect x="0" y="36" width="11" height="11"/><rect x="12" y="36" width="11" height="11"/><rect x="48" y="36" width="11" height="11"/><rect x="60" y="36" width="11" height="11"/><rect x="0" y="48" width="11" height="11"/><rect x="12" y="48" width="11" height="11"/><rect x="48" y="48" width="11" height="11"/><rect x="60" y="48" width="11" height="11"/><rect x="0" y="60" width="11" height="11"/><rect x="12" y="60" width="11" height="11"/><rect x="24" y="60" width="11" height="11"/><rect x="36" y="60" width="11" height="11"/><rect x="48" y="60" width="11" height="11"/></g><g fill="#3d6bff" transform="translate(0 0)"><rect x="0" y="0" width="11" height="11"/><rect x="12" y="0" width="11" height="11"/><rect x="24" y="0" width="11" height="11"/><rect x="36" y="0" width="11" height="11"/><rect x="48" y="0" width="11" height="11"/><rect x="0" y="12" width="11" height="11"/><rect x="12" y="12" width="11" height="11"/><rect x="48" y="12" width="11" height="11"/><rect x="60" y="12" width="11" height="11"/><rect x="0" y="24" width="11" height="11"/><rect x="12" y="24" width="11" height="11"/><rect x="48" y="24" width="11" height="11"/><rect x="60" y="24" width="11" height="11"/><rect x="0" y="36" width="11" height="11"/><rect x="12" y="36" width="11" height="11"/><rect x="48" y="36" width="11" height="11"/><rect x="60" y="36" width="11" height="11"/><rect x="0" y="48" width="11" height="11"/><rect x="12" y="48" width="11" height="11"/><rect x="48" y="48" width="11" height="11"/><rect x="60" y="48" width="11" height="11"/><rect x="0" y="60" width="11" height="11"/><rect x="12" y="60" width="11" height="11"/><rect x="24" y="60" width="11" height="11"/><rect x="36" y="60" width="11" height="11"/><rect x="48" y="60" width="11" height="11"/></g><rect x="60" y="0" width="11" height="11" fill="#ff7a45"/></svg>
+          <dl class="facts">
+            <div class="who"><dt>davron</dt><dd>@portfolio</dd></div>
+            <div><dt>Role</dt><dd>IT enthusiast</dd></div>
+            <div><dt>OS</dt><dd>Arch Linux, daily for 3 years</dd></div>
+            <div><dt>WM</dt><dd>i3</dd></div>
+            <div><dt>Uptime</dt><dd>~5 years hands-on IT</dd></div>
+            <div><dt>Code</dt><dd>Go, C#, Python, Rust</dd></div>
+            <div><dt>Uzbek</dt><dd><span class="lvl">■■■■■■</span> native</dd></div>
+            <div><dt>English</dt><dd><span class="lvl">■■■■■<i>■</i></span> C1</dd></div>
+            <div><dt>Russian</dt><dd><span class="lvl">■■■■<i>■■</i></span> B2</dd></div>
+            <div><dt>Chess</dt><dd>around 1000 Elo</dd></div>
+            <div><dt>Reading</dt><dd>fiction</dd></div>
+          </dl>
+        </div>
+        <p class="swatch" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p>
+        <p><span class="pr">davron@portfolio</span> <span class="dim">~ $</span> <span class="caret">&#9612;</span></p>
+      </div>
+    </article>
   </div>
 </section>
 
-<section id="about" class="band">
-  <div class="in two">
-    <div>
-      <h2>About</h2>
-      <p class="prose">
-        I have about 5 years of hands-on IT experience, mostly gained in computer clubs, and I've used
-        Linux daily for the past 3 years. I'm strong in math, a secondary school graduate, and now
-        building software in Go and C# with AI-assisted development. My goal: building a career in IT
-        and software, aiming to work on things that matter.
-      </p>
-    </div>
-    <dl class="figs">
-      <div><dt>~5 yrs</dt><dd>hands-on IT, mostly in computer clubs</dd></div>
-      <div><dt>3 yrs</dt><dd>on Linux as my daily system</dd></div>
-      <div><dt>7</dt><dd>projects featured below</dd></div>
-      <div><dt>3</dt><dd>languages: Uzbek, Russian, English</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section id="experience" class="band zone">
+<section id="projects" class="band">
   <div class="in">
-    <h2>Experience</h2>
-    <article class="job">
-      <div class="job-side">
-        <p class="job-when">~5 years</p>
-        <p class="job-where">Computer clubs</p>
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="win focus card feat">
+        <div class="tb">Mypatoff/ClubControl</div>
+        <div class="wb">
+          <h3>ClubControl</h3>
+          <p>PC lock and billing system for computer clubs on Windows 11. Built from my years of club work.</p>
+          <p class="tags"><span>C#</span><span>WPF</span><span>.NET 8</span></p>
+          <a href="https://github.com/Mypatoff/ClubControl" class="go" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+      </article>
+      <article class="win card">
+        <div class="tb">Mypatoff/ClubControl-Lite</div>
+        <div class="wb">
+          <h3>ClubControl Lite</h3>
+          <p>The smaller version of ClubControl, with the same PC lock and billing.</p>
+          <p class="tags"><span>C#</span></p>
+          <a href="https://github.com/Mypatoff/ClubControl-Lite" class="go" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+      </article>
+      <article class="win card">
+        <div class="tb">Mypatoff/online-shop-management</div>
+        <div class="wb">
+          <h3>Online shop management</h3>
+          <p>Free shop management app that runs on localhost, started with an .exe or .sh file.</p>
+          <p class="tags"><span>Go</span></p>
+          <a href="https://github.com/Mypatoff/online-shop-management" class="go" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+      </article>
+      <article class="win card">
+        <div class="tb">Mypatoff/TimeTable</div>
+        <div class="wb">
+          <h3>Timetable</h3>
+          <p>School timetable (dars jadvali) manager and generator for Windows.</p>
+          <p class="tags"><span>C#</span></p>
+          <a href="https://github.com/Mypatoff/TimeTable" class="go" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+      </article>
+      <article class="win card">
+        <div class="tb">Mypatoff/screentime</div>
+        <div class="wb">
+          <h3>Screentime</h3>
+          <p>Linux screen-time tracker with a local web dashboard.</p>
+          <p class="tags"><span>HTML</span><span>Linux</span></p>
+          <a href="https://github.com/Mypatoff/screentime" class="go" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+      </article>
+      <article class="win card">
+        <div class="tb">Mypatoff/wasteless</div>
+        <div class="wb">
+          <h3>WasteLess</h3>
+          <p>Local savings and wasted-money tracker. Single user, no login.</p>
+          <p class="tags"><span>Go</span></p>
+          <a href="https://github.com/Mypatoff/wasteless" class="go" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+      </article>
+      <article class="win card">
+        <div class="tb">Mypatoff/basic-math-project</div>
+        <div class="wb">
+          <h3>MathPath</h3>
+          <p>Small Go web app built while learning Go, with AI assistance. User accounts, unlockable levels, dark UI.</p>
+          <p class="tags"><span>Go</span><span>SQLite</span></p>
+          <a href="https://github.com/Mypatoff/basic-math-project" class="go" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+      </article>
+      <article class="win card soon">
+        <div class="tb">coming soon</div>
+        <div class="wb">
+          <h3>Arch Linux + i3 setup</h3>
+          <p>Coming soon.</p>
+        </div>
+      </article>
+    </div>
+
+    <article id="repos" class="win more">
+      <div class="tb">More on GitHub</div>
+      <div class="wb">
+        <p id="repo-status" class="mono dim">Loading repositories&hellip;</p>
+        <ul id="repo-list" class="ls"></ul>
       </div>
-      <div>
-        <h3>Hands-on IT support</h3>
+    </article>
+  </div>
+</section>
+
+<section id="work" class="band alt">
+  <div class="in split">
+    <div>
+      <h2>Experience</h2>
+      <div class="job">
+        <p class="big">~5 years</p>
+        <h3>Computer clubs</h3>
+        <p class="role">Hands-on IT support</p>
         <ul class="ticks">
           <li>PC and laptop repair and hardware diagnostics</li>
           <li>Installing and troubleshooting Windows and Linux</li>
@@ -231,151 +229,38 @@
           <li>Component upgrades</li>
         </ul>
       </div>
-    </article>
-  </div>
-</section>
-
-<section id="skills" class="band">
-  <div class="in">
-    <h2>Skills</h2>
-    <div class="sheet">
-      <div class="panel">
-        <h3>Hardware &amp; repair</h3>
-        <ul class="rows">
-          <li>PC &amp; laptop repair</li>
-          <li>Diagnostics</li>
-          <li>Upgrades</li>
-          <li>Troubleshooting</li>
-        </ul>
-      </div>
-      <div class="panel">
-        <h3>Operating systems</h3>
-        <ul class="rows">
-          <li>Linux <span>Arch</span></li>
-          <li>Windows <span>install &amp; troubleshoot</span></li>
-          <li>Previously <span>Manjaro &amp; Kali</span></li>
-          <li>Desktops <span>GNOME, KDE Plasma, i3</span></li>
-        </ul>
-      </div>
-      <div class="panel">
-        <h3>Programming</h3>
-        <ul class="rows">
-          <li>Go</li>
-          <li>C# / .NET</li>
-          <li>Python</li>
-          <li>Rust <span class="hot">learning</span></li>
-          <li>HTML/CSS <span>basic</span></li>
-          <li>Git/GitHub</li>
-        </ul>
-      </div>
-      <div class="panel">
-        <h3>Other</h3>
-        <ul class="rows">
-          <li>Strong math</li>
-          <li>Problem solving</li>
-        </ul>
-      </div>
     </div>
-  </div>
-</section>
-
-<section id="projects" class="band zone">
-  <div class="in">
-    <h2>Projects</h2>
-    <div class="grid">
-      <article class="card feat">
-        <h3>ClubControl</h3>
-        <p>PC lock and billing system for computer clubs on Windows 11. Built from my years of club work.</p>
-        <div class="tags"><span>C#</span><span>WPF</span><span>.NET 8</span></div>
-        <a href="https://github.com/Mypatoff/ClubControl" class="more" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-      </article>
-      <article class="card">
-        <h3>ClubControl Lite</h3>
-        <p>The smaller version of ClubControl, with the same PC lock and billing.</p>
-        <div class="tags"><span>C#</span></div>
-        <a href="https://github.com/Mypatoff/ClubControl-Lite" class="more" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-      </article>
-      <article class="card">
-        <h3>Online shop management</h3>
-        <p>Free shop management app that runs on localhost, started with an .exe or .sh file.</p>
-        <div class="tags"><span>Go</span></div>
-        <a href="https://github.com/Mypatoff/online-shop-management" class="more" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-      </article>
-      <article class="card">
-        <h3>Timetable</h3>
-        <p>School timetable (dars jadvali) manager and generator for Windows.</p>
-        <div class="tags"><span>C#</span></div>
-        <a href="https://github.com/Mypatoff/TimeTable" class="more" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-      </article>
-      <article class="card">
-        <h3>Screentime</h3>
-        <p>Linux screen-time tracker with a local web dashboard.</p>
-        <div class="tags"><span>HTML</span><span>Linux</span></div>
-        <a href="https://github.com/Mypatoff/screentime" class="more" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-      </article>
-      <article class="card">
-        <h3>WasteLess</h3>
-        <p>Local savings and wasted-money tracker. Single user, no login.</p>
-        <div class="tags"><span>Go</span></div>
-        <a href="https://github.com/Mypatoff/wasteless" class="more" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-      </article>
-      <article class="card">
-        <h3>MathPath</h3>
-        <p>Small Go web app built while learning Go, with AI assistance. User accounts, unlockable levels, dark UI.</p>
-        <div class="tags"><span>Go</span><span>SQLite</span></div>
-        <a href="https://github.com/Mypatoff/basic-math-project" class="more" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-      </article>
-      <article class="card soon">
-        <h3>Arch Linux + i3 setup</h3>
-        <p>Coming soon.</p>
-      </article>
-    </div>
-
-    <div id="repos" class="repos">
-      <h3 class="sub">More on GitHub</h3>
-      <p id="repo-status" class="status">Loading repositories&hellip;</p>
-      <div id="repo-grid" class="grid"></div>
-    </div>
-  </div>
-</section>
-
-<section id="languages" class="band">
-  <div class="in two">
     <div>
-      <h2>Languages</h2>
-      <ul class="langs">
-        <li>
-          <p><b>Uzbek</b><span>Native</span></p>
-          <div class="scale lv6"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        </li>
-        <li>
-          <p><b>English</b><span>C1</span></p>
-          <div class="scale lv5"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        </li>
-        <li>
-          <p><b>Russian</b><span>B2</span></p>
-          <div class="scale lv4"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        </li>
-      </ul>
-      <p class="note">Scale runs A1 to C2.</p>
-    </div>
-    <div id="interests">
-      <h2>Interests</h2>
-      <ul class="rows big">
-        <li>Chess <span>around 1000 Elo</span></li>
-        <li>Reading <span>fiction</span></li>
-      </ul>
+      <h2>Skills</h2>
+      <div class="skills">
+        <div>
+          <h3>Hardware &amp; repair</h3>
+          <p class="tags"><span>PC &amp; laptop repair</span><span>Diagnostics</span><span>Upgrades</span><span>Troubleshooting</span></p>
+        </div>
+        <div>
+          <h3>Operating systems</h3>
+          <p class="tags"><span>Linux (Arch)</span><span>Windows (install &amp; troubleshoot)</span><span>Previously Manjaro &amp; Kali</span><span>GNOME</span><span>KDE Plasma</span><span>i3</span></p>
+        </div>
+        <div>
+          <h3>Programming</h3>
+          <p class="tags"><span>Go</span><span>C# / .NET</span><span>Python</span><span class="hot">Rust (learning)</span><span>HTML/CSS (basic)</span><span>Git/GitHub</span></p>
+        </div>
+        <div>
+          <h3>Other</h3>
+          <p class="tags"><span>Strong math</span><span>Problem solving</span></p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="contact" class="band contact">
+<section id="contact" class="band">
   <div class="in">
     <h2>Contact</h2>
     <ul class="reach">
-      <li><span>GitHub</span><a href="https://github.com/Mypatoff" target="_blank" rel="noopener noreferrer">github.com/Mypatoff</a></li>
-      <li><span>Email</span><a href="mailto:cyberac89@proton.me">cyberac89@proton.me</a></li>
-      <li><span>Telegram</span><a href="https://t.me/spacezxc" target="_blank" rel="noopener noreferrer">@spacezxc</a></li>
+      <li><a href="https://github.com/Mypatoff" target="_blank" rel="noopener noreferrer"><span>GitHub</span>github.com/Mypatoff</a></li>
+      <li><a href="mailto:cyberac89@proton.me"><span>Email</span>cyberac89@proton.me</a></li>
+      <li><a href="https://t.me/spacezxc" target="_blank" rel="noopener noreferrer"><span>Telegram</span>@spacezxc</a></li>
     </ul>
   </div>
 </section>
@@ -383,9 +268,7 @@
 </main>
 
 <footer class="foot">
-  <div class="in">
-    <p>&copy; <span id="year">2026</span> Davron. Plain HTML, CSS and JavaScript on GitHub Pages.</p>
-  </div>
+  <p class="in">&copy; <span id="year">2026</span> Davron. Plain HTML, CSS and JavaScript on GitHub Pages.</p>
 </footer>
 
 <script src="script.js"></script>
