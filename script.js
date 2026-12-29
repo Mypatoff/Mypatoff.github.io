@@ -37,7 +37,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
   var profileUrl = "https://github.com/Mypatoff";
 
   // Already shown as project cards, or not worth listing.
-  var featured = ["Mypatoff.github.io", "Mypatoff", "CTime", "markaz", "ClubControl-Lite", "TimeTable", "online-shop-management", "mini-music", "screentime", "chess-review", "wasteless", "basic-math-project"];
+  var featured = ["Mypatoff.github.io", "Mypatoff", "CTime", "markaz", "ClubControl-Lite", "TimeTable", "online-shop-management", "mini-music", "screentime", "chess-review", "chess-trainer", "coffee-shop", "wasteless", "basic-math-project"];
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -77,7 +77,8 @@ document.getElementById("year").textContent = new Date().getFullYear();
       if (!Array.isArray(repos)) throw new Error("bad data");
 
       var rest = repos.filter(function (r) {
-        return !r.fork && featured.indexOf(r.name) === -1;
+        // No description means it is empty or not ready to show yet.
+        return !r.fork && r.description && featured.indexOf(r.name) === -1;
       }).slice(0, 8);
 
       if (rest.length === 0) {
